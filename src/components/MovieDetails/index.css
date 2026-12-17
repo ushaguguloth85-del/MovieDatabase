@@ -1,0 +1,61 @@
+.movie-details-container {
+  color: white;
+  min-height: 100vh;
+}
+
+.movie-banner {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 55px 7%;
+  background-size: cover;
+  background-position: center;
+  background-color: #1c2738;
+}
+
+.details-poster {
+  width: 280px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.details-content {
+  max-width: 750px;
+}
+
+.details-content h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.details-content p {
+  line-height: 1.7;
+  color: #dddddd;
+}
+
+.details-content h3 {
+  color: #f5c518;
+  margin-top: 25px;
+}
+
+.details-status {
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+@media (max-width: 650px) {
+  .movie-banner {
+    flex-direction: column;
+    padding: 30px 20px;
+    text-align: center;
+  }
+
+  .details-poster {
+    width: 220px;
+  }
+
+  .details-content h1 {
+    font-size: 27px;
+  }
+}
